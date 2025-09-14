@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Fernanda</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      color: white;
+      background-color: #000;
+      overflow: hidden;
+    }
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+      animation: fadeInDown 1.5s ease;
+    }
+    iframe {
+      border-radius: 20px;
+      box-shadow: 0 0 30px rgba(255, 255, 255, 0.8);
+      width: 80%;
+      height: 400px;
+      opacity: 0;
+      animation: fadeIn 2s ease forwards;
+      animation-delay: 1s;
+    }
+    p {
+      margin-top: 20px;
+      font-size: 1.2em;
+      animation: fadeInUp 2s ease forwards;
+      animation-delay: 2s;
+      opacity: 0;
+    }
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+    @keyframes fadeInDown {
+      from { transform: translateY(-30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    @keyframes fadeInUp {
+      from { transform: translateY(30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Hey Fernanda</h1>
+  
+  <iframe 
+    src="https://www.youtube.com/embed/IFxR4ZIHAjc?rel=0&modestbranding=1&showinfo=0&color=white" 
+    frameborder="0" 
+    allow="autoplay; encrypted-media" 
+    allowfullscreen>
+  </iframe>
+  
+  <p>Just wanted to reintroduce myself 🙂</p>
+</body>
+</html>
